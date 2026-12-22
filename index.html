@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>أثر | قميص رجالي</title>
-<meta name="description" content="قميص أثر الرجالي – أناقة تدوم طوال اليوم. مصنوع من أجود الأقمشة، متوفر بـ10 ألوان. سعر 4900 دج مع توصيل لجميع الولايات.">
+<meta name="description" content="قميص أثر الرجالي – أناقة تدوم طوال اليوم. مصنوع من أجود الأقمشة، متوفر بـ10 ألوان. سعر 4900 دج مع الدفع عند الاستلام.">
 <link rel="canonical" href="https://athar-shop.com/qamis-athar">
 
 <meta property="og:title" content="قميص أثر الرجالي | كن فخورا بأناقتك">
-<meta property="og:description" content="قميص رجالي راقٍ من أثر، بعشرة ألوان وسعر 4900 دج مع توصيل لجميع الولايات.">
+<meta property="og:description" content="قميص رجالي راقٍ من أثر، بعشرة ألوان وسعر 4900 دج مع الدفع عند الاستلام.">
 <meta property="og:image" content="https://athar-shop.com/1.webp">
 <meta property="og:type" content="product">
 <meta property="og:url" content="https://athar-shop.com/qamis-athar">
@@ -273,6 +273,15 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 .total-row span { white-space:nowrap; }
 @media (max-width:600px) { .total-row { padding:14px 18px; font-size:17px; } }
 .review-shot { display:block; width:100%; height:auto; border:1px solid #eee; border-radius:12px; margin:8px 0; }
+.black-header { padding: 8px 0; }
+.logo-box img { height: 40px; }
+.price-wrapper { margin: 0 0 10px; }
+.price-text { font-size: 22px; padding: 2px 24px; }
+.cod-note { margin: 4px 0 0; }
+.feats { list-style: none; background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 10px 14px; margin: 10px 0; font-weight: 600; line-height: 2; }
+.quantity-note { background: #eef7ee; color: #14601a; }
+.field-hint { display: block; font-size: 12px; color: #555; margin-top: 4px; }
+.size-error { color: #c62828; font-weight: 700; text-align: center; margin: -10px 0 14px; }
 </style>
 </head>
 <body>
@@ -285,8 +294,12 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 
 <main class="container">
 
-<h1 class="hero-title">قميص أثر الرجالي</h1>
+<h1 class="hero-title">قميص أثر الشتوي للرجال</h1>
 <p class="hero-sub">أناقة كلاسيكية تليق بك في كل مناسبة</p>
+<div class="price-wrapper">
+  <div class="price-text">4900 دج</div>
+  <div class="cod-note">✅ الدفع عند الاستلام</div>
+</div>
 
 <div class="slider-container">
   <button class="slider-btn next" id="nextBtn" aria-label="التالي" type="button">&#9654;</button>
@@ -297,22 +310,26 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
   <div class="thumbnails" id="thumbnails"></div>
 </div>
 
-<div class="price-wrapper">
-  <div class="price-text">4900 دج</div>
-</div>
 
 <ul class="trust">
-  <li class="cod-note">✅ الدفع عند الاستلام</li>
   <li>🔁 استبدال خلال 3 أيام عند خطأ المقاس أو اللون أو عيب التصنيع</li>
   <li>🚚 توصيل للمكتب أو المنزل</li>
 </ul>
 
+<ul class="feats">
+  <li>❄️ قماش أريور مخطط شتوي بسماكة جيدة</li>
+  <li>✨ ياقة مرتفعة وأزرار ذهبية</li>
+  <li>🎨 عشرة ألوان</li>
+</ul>
+    <img class="review-shot" src="review1.webp" alt="تعليق الزبون رجاء عطالله على منتجات أثر" width="720" height="256" loading="lazy">
+    <img class="review-shot" src="review2.webp" alt="تعليق الزبون خالد ريح على منتجات أثر" width="720" height="237" loading="lazy">
+
 <div class="color-section">
-  <div class="section-label" style="margin-top:0;">يرجى اختيار اللون المناسب</div>
+  <div class="section-label" style="margin-top:0;">اختر لونك</div>
   <div class="colors-wrapper" id="colorGallery"></div>
 </div>
 
-<div class="section-label">يرجى اختيار المقاس المناسب</div>
+<div class="section-label">اختر مقاسك</div>
 <div style="text-align:center"><button type="button" class="chart-btn" id="chartOpen">📏 جدول المقاسات</button></div>
 <div class="sizes" id="sizesContainer">
   <button class="size-btn" data-size="52" id="size52Btn" type="button">52</button>
@@ -320,6 +337,8 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
   <button class="size-btn" data-size="56" type="button">56</button>
   <button class="size-btn" data-size="58" type="button">58</button>
 </div>
+
+<div id="sizeError" class="size-error hidden" role="alert">⚠️ اختر المقاس لإكمال الطلب</div>
 
 <div class="section-label">الكمية المطلوبة</div>
 <div class="quantity-section">
@@ -331,12 +350,12 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 </div>
 
 <div class="quantity-note-wrap">
-  <span class="quantity-note">&#9888;&#65039;لطلب أكثر من لون أو قطعة، حدد الكمية وسنتصل بك للتأكيد | |</span>
+  <span class="quantity-note">🛍️ تريد أكثر من لون أو مقاس؟ حدد الكمية وسنتصل بك لتسجيل اختيارك</span>
 </div>
 
   
 <div class="order-card">
-  <div class="order-title-wrap"><div class="order-title"> يرجى ملء معلوماتكم</div></div>
+  <div class="order-title-wrap"><div class="order-title">أكمل طلبك</div></div>
   <form id="order-form" autocomplete="on" novalidate>
 
     <div class="hp-field" aria-hidden="true">
@@ -378,6 +397,7 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
       <select id="wilaya" required>
         <option value="">اختر الولاية</option>
       </select>
+      <small class="field-hint">لم تجد ولايتك الجديدة؟ اختر الولاية التي كانت تتبع لها.</small>
     </div>
 
     <div id="delivery-unavailable-msg" class="delivery-unavailable hidden">
@@ -388,6 +408,7 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     <div class="form-group hidden" id="office-group">
       <label for="office"><span class="required">*</span>المكتب</label>
       <select id="office"></select>
+      <small class="field-hint"><a href="Tawssil.html" target="_blank" rel="noopener">📍 مواقع مكاتب التوصيل</a></small>
     </div>
 
     <div class="form-group hidden" id="commune-group">
@@ -415,7 +436,7 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
   <div class="desc-title">وصف المنتج</div>
   <div class="desc-body">
 قميص أنيق بعشرة ألوان جذابة، مصنوع من قماش مخطط (أريور) سماكته جيدة، شتوي، يجمع بين جمال المظهر وأناقة الإطلالة.
-ياقة مرتفعة، أزرار ذهبية وتفاصيل دقيقة تضفي عليه لمسة من الفخامة.  </div>
+ياقة مرتفعة، أزرار ذهبية وتفاصيل دقيقة تضفي عليه لمسة من الفخامة.<br>🧺 الغسل: كالقمصان الشتوية.  </div>
 </div>
 
 <div class="product-description">
@@ -427,8 +448,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 <div class="product-description">
   <div class="desc-title">رضا الزبون أولى أولوياتنا</div>
   <div class="desc-body">
-    <img class="review-shot" src="review1.webp" alt="تعليق الزبون رجاء عطالله على منتجات أثر" width="720" height="256" loading="lazy">
-    <img class="review-shot" src="review2.webp" alt="تعليق الزبون خالد ريح على منتجات أثر" width="720" height="237" loading="lazy">
     <img class="review-shot" src="review3.webp" alt="تعليق الزبون taoues_creative على منتجات أثر" width="720" height="222" loading="lazy">
     <img class="review-shot" src="501.webp" alt="تعليق الزبون الأخ على منتجات أثر" width="720" height="222" loading="lazy">
     <img class="review-shot" src="502.webp" alt="تعليق الزبون نيا من تبسة على منتجات أثر" width="720" height="222" loading="lazy">    
@@ -453,7 +472,7 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
   </div>
   <div class="company-text">اضغط هنا لتعرف موقع مكتب التوصيل</div>
   <div class="company-box">
-    <a href="Tawssil.html"><img src="ZR Black logo.svg" alt="ZR Express" style="cursor:pointer;" loading="lazy"></a>
+    <a href="Tawssil.html" target="_blank" rel="noopener"><img src="ZR Black logo.svg" alt="ZR Express" style="cursor:pointer;" loading="lazy"></a>
   </div>
 </div>
 
@@ -464,8 +483,8 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     <div class="thanks-logo"><img src="logooo.png" alt="ATHAR" width="253" height="96"></div>
     <div class="thanks-check" aria-hidden="true">&#10003;</div>
     <h2 id="thanksName">شكراً لك</h2>
-    <p>تم تأكيد طلبك بنجاح.</p>
-    <p>سنتصل بك قريباً لتأكيد التفاصيل وترتيب التوصيل إن شاء الله.</p>
+    <p>استلمنا طلبك بنجاح.</p>
+    <p>أجب على اتصالنا لتأكيد الطلب وإرساله إن شاء الله.</p>
     <div class="thanks-total" id="thanksTotal"></div>
     <button type="button" id="thanksClose">حسناً</button>
     <p class="pay-note">لا تدفع شيئاً الآن، الدفع عند الاستلام</p>
@@ -686,6 +705,7 @@ var ATHAR_COMMUNES = [
     document.querySelectorAll('.size-btn').forEach(function (b) { b.classList.remove('active'); });
     btn.classList.add('active');
     selectedSize = btn.dataset.size;
+    $('sizeError').classList.add('hidden');
     updateSummary();
   }
 
@@ -907,11 +927,16 @@ var ATHAR_COMMUNES = [
     var communeEl = $('commune');
     var communeName = method === 'home' ? (communeEl ? communeEl.value : '') : '';
 
-    if (!fullName || !phone || !wilayaIndex) { showMessage('يرجى ملء كافة الحقول الضرورية.', 'error'); return; }
+    if (!fullName || !phone || !wilayaIndex) {
+      showMessage('يرجى ملء كافة الحقول الضرورية.', 'error');
+      var miss = $(!fullName ? 'fullName' : !phone ? 'phone' : 'wilaya');
+      miss.setCustomValidity('يرجى ملء هذا الحقل'); miss.reportValidity(); miss.setCustomValidity('');
+      return;
+    }
     if (!PHONE_REGEX.test(phone)) { showMessage('رقم الهاتف يجب أن يتكون من 10 أرقام ويبدأ بـ 05 أو 06 أو 07.', 'error'); return; }
     if (altPhone && !ALT_PHONE_REGEX.test(altPhone)) { showMessage('رقم الهاتف الاحتياطي غير صحيح.', 'error'); return; }
     if (!selectedColor) { showMessage('يرجى اختيار اللون.', 'error'); return; }
-    if (!size) { showMessage('يرجى اختيار المقاس.', 'error'); $('sizesContainer').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+    if (!size) { $('sizeError').classList.remove('hidden'); showMessage('يرجى اختيار المقاس.', 'error'); $('sizesContainer').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     if (!isDeliveryAvailable(wilayaIndex)) { showMessage('التوصيل غير متاح حالياً لهذه الولاية.', 'warning'); return; }
     if (method === 'office' && !officeName) { showMessage('يرجى اختيار المكتب.', 'error'); return; }
     if (method === 'home' && !communeName) { showMessage('يرجى اختيار البلدية.', 'error'); return; }
@@ -928,8 +953,7 @@ var ATHAR_COMMUNES = [
     var fillSeconds = formStartedAt ? Math.round((Date.now() - formStartedAt) / 1000) : 0;
     if (fillSeconds < MIN_FILL_SECONDS) { showMessage('يرجى مراجعة معلوماتك ثم اضغط على تأكيد الطلب مرة أخرى.', 'warning'); if (!formStartedAt) formStartedAt = Date.now(); return; }
 
-    var cleanPhone = phone.replace(/\D/g, '');
-    var dedupKey = 'ord_' + Date.now() + '_' + cleanPhone + '_' + Math.random().toString(36).slice(2, 7);
+    var dedupKey = 'ord_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
 
 
     var formatPhone = function (p) { return p.startsWith('0') ? '+213' + p.slice(1) : p; };
@@ -980,7 +1004,7 @@ var ATHAR_COMMUNES = [
       // Lead فقط عند تسجيل الطلب. أرسل Purchase من الخادم بعد التأكيد أو التسليم
       trackEvent('Lead', { value: total, currency: 'DZD' }, dedupKey + '_ld');
 
-      showMessage('تمّ تأكيد طلبك ... سنتصل بك إن شاء اللَّه.', 'success');
+      showMessage('استلمنا طلبك، أجب على اتصالنا لتأكيده إن شاء الله.', 'success');
 
       $('thanksName').textContent = 'شكراً لك ' + fullName;
       $('thanksTotal').textContent = 'المبلغ عند الاستلام: ' + total + ' دج';
@@ -1116,7 +1140,7 @@ var ATHAR_COMMUNES = [
 <dialog class="chart" id="sizeChart" aria-label="جدول المقاسات">
   <div class="chart-head"><img src="logooo.png" alt="ATHAR" width="253" height="96" loading="lazy"><button type="button" id="chartClose" aria-label="إغلاق">✕</button></div>
   <table><thead><tr><th>المقاس</th><th>الطول المناسب</th><th>الوزن التقريبي</th></tr></thead><tbody><tr><th scope="row">52</th><td>160–170 سم</td><td>60–70 كغ</td></tr><tr><th scope="row">54</th><td>170–178 سم</td><td>70–88 كغ</td></tr><tr><th scope="row">56</th><td>178–185 سم</td><td>88–95 كغ</td></tr><tr><th scope="row">58</th><td>185–195 سم</td><td>95–105 كغ</td></tr></tbody></table>
-  <p>المقاسات تقريبية، ونؤكد معكم المقاس المناسب عند الاتصال بحول الله تعالى.</p>
+  <p>المقاسات تقريبية، ونؤكد معكم المقاس المناسب عند الاتصال بحول الله تعالى. إن كان طولك ووزنك في مقاسين مختلفين فاختر الأقرب ونحدده معك.</p>
 </dialog>
 <script>
 (function () {
